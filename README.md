@@ -1,4 +1,4 @@
-<!-- 🌱 Header -->
+<!-- 🌱 Header --> 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2ea44f&height=200&section=header&text=Root92&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Growing%20from%20the%20root%20%F0%9F%8C%B1&descAlignY=56&descSize=18" />
 </p>
